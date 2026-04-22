@@ -1,0 +1,1 @@
+import{U as s,D as u,V as c,E as i}from"#entry";import{u as n}from"./BPQkgFbW.js";import"./BEhDsPGk.js";const p=s(async(r,m)=>{let e,t;const a=n(),o=u();if([e,t]=c(()=>a.fetchUser()),await e,t(),!a.user)return i(o({name:"login",query:{redirect:r.path}}))});export{p as default};

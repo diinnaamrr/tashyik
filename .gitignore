@@ -1,0 +1,47 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Build / cache artifacts
+**/dist/
+**/build/
+**/.nuxt/
+**/.output/
+**/.cache/
+**/coverage/
+
+# Laravel / PHP
+**/storage/*.key
+**/storage/logs/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/testing/*
+**/storage/framework/views/*
+**/bootstrap/cache/*.php
+
+# Runtime/temp files
+*.pid
+*.seed
+*.pid.lock
+*.tmp

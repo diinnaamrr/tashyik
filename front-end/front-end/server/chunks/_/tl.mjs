@@ -1,0 +1,339 @@
+const tl = {
+  seo: {
+    login: { title: "Mag-login" },
+    register: { title: "Gumawa ng Account" },
+    service_provider_register: { title: "Magrehistro bilang Service Provider" },
+    orders: { title: "Aking Mga Order", view: { title: "Mga Detalye ng Order" } },
+    addresses: { title: "Aking Mga Address", create: { title: "Magdagdag ng Bagong Address" }, edit: { title: "I-edit ang Address" } },
+    profile: { title: "Personal na Profile" },
+    forgot_password: { title: "Nakalimutan ang Password" },
+    reset_password: { title: "I-reset ang Password" },
+    service_provider: {
+      title: "Sumali bilang Technician",
+      description: "Magrehistro bilang isang sumusuportang tagapagbigay ng serbisyo. Mag-alok ng air conditioning, kuryente, pagtutubero, kagamitan, carpentry, pagpipinta, satellite, paglilinis, pagkontrol ng peste at magaan na serbisyo sa bahay nang ligtas at madali."
+    },
+    categories: {
+      title: "Mga Kategorya",
+      description: "Pumili mula sa mga kategorya ng pagpapanatili ng bahay tulad ng pagtutubero, kuryente, air conditioning at pagkukumpuni ng appliance. Mag-book ng maaasahang technician nang mabilis at may kumpiyansa."
+    },
+    about: {
+      title: "Tungkol sa Amin",
+      description: "Saudi platform na dalubhasa sa pagkonekta sa iyo sa mga akreditadong technician para sa lahat ng serbisyo sa bahay. Mabilis, ligtas at maginhawa. Ang aming layunin ay kapayapaan ng isip at kalidad sa bahay."
+    },
+    contact: {
+      title: "Makipag-ugnayan sa Amin",
+      description: "Handa ang aming team na tumanggap ng mga mensahe at tumugon nang mabilis. Punan ang mga detalye at makikipag-ugnayan kami upang tulungan ka."
+    }
+  },
+  common: {
+    brand: "Tashyik",
+    account: "Account",
+    next: "Susunod",
+    back: "Bumalik",
+    short_description: "Mga Serbisyo sa Pagpapanatili ng Bahay",
+    order_service: "Mag-order ng Serbisyo",
+    load_more: "Mag-load Pa",
+    save: "I-save",
+    select_type: "Pumili ng Uri",
+    select_categories: "Pumili ng Kategorya",
+    individual: "Indibidwal",
+    institution: "Institusyon",
+    company: "Kumpanya",
+    update: "I-update",
+    delete: "Tanggalin",
+    updated_successfully: "Matagumpay na Na-update",
+    page_not_found: "Hindi Nahanap ang Pahina",
+    or: "o",
+    request_under_review: "Kasalukuyang sinusuri ang iyong kahilingan",
+    back_to_home: "Bumalik sa Home",
+    no_price: "Napagkasunduang Presyo",
+    select_city: "Pumili ng Lungsod",
+    search_for_services: "Maghanap ng mga serbisyo...",
+    search: "Hanapin",
+    promotion: "Diskwento {percentage}%",
+    warranty: "Warranty ng {duration}",
+    all: "Lahat",
+    wallet_balance: "Balanse sa Wallet",
+    optional: "Opsyonal",
+    select_address: "Pumili ng Address",
+    done: "Tapos na"
+  },
+  alt: {
+    category: "Kategorya {category}",
+    service: "Serbisyo {service}"
+  },
+  home: {
+    hero: {
+      title: "Ang Tashyik ay bukas na sa Saudi Arabia!",
+      subtitle: { part_1: "Nandito kami", part_2: "upang gawing madali ang buhay mo" },
+      highlight_1: "Mga Akreditadong Technician",
+      highlight_2: "Tumutugon sa loob ng ilang minuto",
+      description: "Nag-aalok kami ng kumpletong serbisyo sa pagpapanatili ng bahay. Direkta sa iyong pintuan nang mabilis at madali.",
+      actions: { browse_categories: "Tingnan ang Kategorya", request_custom_service: "Humiling ng Pasadyang Serbisyo" }
+    },
+    categories: { title: "Lahat ng kailangan mo ay nandito!", action: "Tingnan Lahat ng Kategorya" },
+    features: {
+      title: "Bakit libu-libong customer ang nagtitiwala sa amin?",
+      subtitle: "Ipinagmamalaki namin ang tiwala ng aming mga customer dahil nagbibigay kami ng maaasahang serbisyo.",
+      feature_1: { title: "+300", description: "Serbisyo sa Bahay" },
+      feature_2: { title: "3,800+", description: "Professional Technician" },
+      feature_3: { title: "632,000+", description: "Natapos na Trabaho" },
+      feature_4: { title: "25+", description: "Lungsod na Pinaglilingkuran" },
+      feature_5: { title: "4.8", description: "Average na Pagsusuri" }
+    },
+    reviews: {
+      title: "Mga Boses mula sa Customer!",
+      item_1: { name: "Fahad Al-Anzi", body: "Napakagandang app! Tumawag ako ng technician at nakarating agad. Malinis ang trabaho at makatwiran ang presyo.", date: "Nakaraang linggo" },
+      item_2: { name: "Sarah Al-Qahtani", body: "Kahanga-hangang karanasan! Nakipag-ugnayan ako sa suporta at nakatanggap ng mabilis na tulong.", date: "2 araw na nakalipas" },
+      item_3: { name: "Mohammed Al-Sulaimani", body: "Mabilis at propesyonal na technician. Natapos ang pag-aayos sa aircon nang mabilis.", date: "Kahapon" }
+    },
+    questions: { title: "Mga Katangungan na Maaaring Itanong Mo!" }
+  },
+  download_app: {
+    title: "Pinagsasama ang lahat ng serbisyo sa bahay.. sa isang app!",
+    subtitle: "I-download ang app at tumawag nang madali. Lahat ng hakbang mula sa iyong telepono sa isang click.",
+    get_it_on: "Makuha sa",
+    download_on_the: "I-download sa",
+    highlight_1: "Mag-order sa ilang segundo",
+    highlight_2: "Ligtas ang pagbabayad",
+    highlight_3: "Sundan ang technician"
+  },
+  footer: {
+    copyright: "Lahat ng karapatan ay nakalaan",
+    developed_by: "Binuo ni",
+    developer: "Traffic Plus",
+    contact_us: { title: "Makipag-ugnayan sa Amin", support: "Suporta sa Customer 24/7" },
+    resources: "Mahalagang Link",
+    download_app: "I-download ang App",
+    saudi_business_center: "Na-verify sa Business Platform"
+  },
+  navigation: {
+    home: "Home",
+    login: "Mag-login",
+    register: "Magrehistro",
+    about: "Tungkol sa Amin",
+    categories: "Mga Kategorya",
+    download_app: "I-download ang App",
+    contact: "Makipag-ugnayan",
+    articles: "Mga Artikulo",
+    logout: "Mag-logout",
+    privacy_policy: "Patakaran sa Privacy",
+    terms_and_conditions: "Tuntunin at Kundisyon",
+    service_provider: "Magrehistro bilang Service Provider",
+    profile: { title: "Aking Account", subtitle: "Pamahalaan ang personal na impormasyon" },
+    orders: { title: "Aking Mga Order", subtitle: "Sundan ang iyong mga order" },
+    addresses: { title: "Aking Address", subtitle: "Pamahalaan ang mga address" }
+  },
+  guest: {
+    login: {
+      title: "Maligayang Pagdating!",
+      subtitle: "Mag-login upang isagawa ang iyong kahilingan nang madali",
+      forgot_password: "Nakalimutan ang rhesrtaward?",
+      sign_in: "Mag-sign in",
+      sign_up: "Gumawa ng Bagong Account",
+      no_account: "Wala pang account?"
+    },
+    register: {
+      customer: { title: "Gumawa ng Bagong Account", subtitle: "Gumawa ng account at mag-order nang madali" },
+      service_provider: {
+        title: "Gumawa ng Account Ngayon",
+        subtitle: "Magrehistro bilang technician at magsimulang tumanggap ng trabaho",
+        applied: { title: "Matagumpay na Pagpaparehistro", subtitle: "Sinusuri na ang iyong kahilingan" }
+      },
+      title: "Gumawa ng Bagong Account",
+      create_account: "Gumawa ng Account",
+      have_account: "May account na ba?",
+      sign_in: "Mag-sign in"
+    },
+    forgot_password: {
+      title: "Nakalimutan ang Password?",
+      subtitle: "Ilagay ang iyong email para padalhan ka ng verification code",
+      send_otp: "Magpadala ng Code",
+      otp_subtitle: "Ilagay ang code na ipinadala sa iyong email",
+      otp_label: "Verification Code",
+      verify_otp: "Patunayan ang Code",
+      resend_otp: "Ipadala muli ang Code",
+      success_message: "Naipadala na ang code sa iyong email",
+      back_to_login: "Bumalik sa pag-login"
+    },
+    reset_password: {
+      title: "I-reset ang Password",
+      subtitle: "Ilagay ang iyong bagong password",
+      reset_button: "I-reset",
+      success_message: "Matagumpay na na-reset. Maaari ka nang mag-login."
+    }
+  },
+  inputs: {
+    email: "Email",
+    email_optional: "Email (Opsyonal)",
+    name: "Ano ang pangalan mo?",
+    phone: "Numero ng Telepono",
+    password: "Password",
+    current_password: "Kasalukuyang Password",
+    new_password: "Bagong Password",
+    password_confirmation: "I-kumpirma ang Password",
+    remember_me: "Tandaan Ako",
+    city: "Saan ka nakatira?",
+    entity_type: "Uri ng Account",
+    categories: "Mga Kategorya",
+    residence_name: "Pangalan sa ID/Iqama",
+    residence_number: "Numero ng ID/Iqama",
+    residence_image: "Kopya ng ID/Iqama",
+    commercial_registration_number: "Commercial Registration Number",
+    commercial_registration_image: "Kopya ng Commercial Registration",
+    bank_name: "Pangalan ng Bangko",
+    iban: "IBAN",
+    personal_picture: "Larawan ng Profile",
+    national_address_image: "Kopya ng National Address",
+    tax_registration_number: "Tax Registration Number",
+    address: { title: "Address", placeholder: "Hal. Sukhumvit Road" },
+    type_address_name: { title: "Pangalan ng Address", placeholder: "Hal. Bahay" },
+    landmark: { title: "Landmark", placeholder: "Hal. Malapit sa gas station" },
+    address_name: "Pangalan ng Address",
+    building_number: "Numero ng Gusali",
+    floor_number: "Palapag",
+    apartment_number: "Numero ng Apartment"
+  },
+  services: {
+    empty: { title: "Walang nahanap na serbisyo", subtitle: "Subukang maghanap ng iba" },
+    invoice: {
+      title: "Tingnan ang Invoice",
+      service: "Serbisyo",
+      service_price: "Presyo ng Serbisyo",
+      visit_cost: "Bayad sa Pagbisita",
+      subtotal: "Subtotal",
+      tax: "Buwis",
+      wallet_balance: "Balanse sa Wallet",
+      total: "Kabuuan",
+      pay: "Magbayad",
+      request: "Kumpirmahin ang Order"
+    },
+    custom_service: {
+      title: "Hindi sigurado sa serbisyo?",
+      subtitle: "Ipaliwanag ang iyong problema at kumuha ng quote mula sa isang dalubhasang technician.",
+      action: "Humiling ng Pasadyang Serbisyo"
+    }
+  },
+  orders: {
+    name: "Aking Mga Order",
+    navigation: { new: "Bago", in_progress: "Isinasagawa", completed: "Tapos na" },
+    empty: { title: "Walang Order", subtitle: "Walang nahanap na kasaysayan ng order", view_services: "Mag-order Ngayon" },
+    make: {
+      title: "Humiling ng Serbisyo",
+      address: "Address ng Serbisyo",
+      details: { title: "Mga Detalye ng Serbisyo", description: "Tukuyin ang iyong problema..." },
+      coupons: { title: "Mayroon ka bang discount code?", placeholder: "Ilagay ang code", apply: "Gamitin" },
+      summary: { title: "Buod ng Order" }
+    }
+  },
+  notifications: {
+    title: "Mga Notification",
+    no_notifications: "Walang Notification"
+  },
+  addresses: {
+    title: "Aking Mga Address",
+    heading: { title: "Mga Naka-save na Address", subtitle: "Pamahalaan ang iyong mga address.", action: "Magdagdag ng Address" },
+    new: { title: "Magdagdag ng Bagong Address", subtitle: "Itakda ang iyong lokasyon sa mapa." },
+    create: { title: "Magdagdag ng Address", heading: { title: "Magdagdag ng Bagong Address", subtitle: "Mangyaring pumili ng lokasyon" }, save: "I-save ang Address" },
+    edit: { title: "I-edit ang Address", heading: { title: "I-edit ang Address", subtitle: "I-update ang lokasyon at impormasyon" }, save: "I-update ang Address" },
+    form: { title: "Detalye ng Address", options: { home: "Bahay", work: "Trabaho", other: "Iba pa" } }
+  },
+  address: {
+    details: "Gusali {building_number}, Apartment {apartment_number}, Palapag {floor_number}",
+    mark_as_default: "Itakda bilang default"
+  },
+  profile: {
+    name: "Profile",
+    header: { title: "Mga Setting ng Profile", subtitle: "I-edit ang iyong profile at password" },
+    information: "Impormasyon ng Profile",
+    update_password: "I-update ang Password",
+    delete_account: "Tanggalin ang Account"
+  },
+  service_provider: {
+    h1: {
+      title: "Magrehistro bilang Technician Kasama Namin",
+      description: "Ikaw ba ay may kasanayan sa pagpapanatili ng bahay? Sumali sa amin at mag-alok ng iyong serbisyo sa propesyonal na paraan."
+    },
+    h2: {
+      title: "Magsimula Ngayon",
+      description: "Tumatanggap kami ng mga service provider sa iba't ibang field:",
+      items: ["Aircon", "Kuryente", "Pagtutubero", "Kagamitan sa Bahay", "Carpentry", "Pagpipinta", "Satellite", "Paglilinis", "Peste", "Mga Serbisyo sa Bahay"]
+    },
+    button: "Magrehistro Ngayon"
+  },
+  categories: {
+    title: "Lahat ng serbisyo sa pagpapanatili na kailangan mo",
+    subtitle: "Pumili at mag-book ng propesyonal technician nang madali",
+    banner: { title: "Handa nang magsimula sa Tashyik?", subtitle: "I-download ang app at kumuha ng unang serbisyo." }
+  },
+  service: {
+    order_service: "Mag-order Ngayon",
+    actions: { order_now: "Mag-order!", view_details: "Tingnan ang Detalye" },
+    highlight_1: "Eksperto at Sertipikadong Technician",
+    highlight_2: "Ligtas na Pagbabayad",
+    highlight_3: "Kalidad na Ganting",
+    highlights: { title: "Ano ang gagawin namin para sa iyo?" }
+  },
+  order: {
+    id: "ID ng Order",
+    title: "Detalye ng Order",
+    actions: { view_details: "Tingnan ang Detalye", rate: "Suriin ang Serbisyo", order_again: "Mag-order Muli", cancel: { title: "Kanselahin at Refund", description: "Kailangan mong maghintay ng 15 minuto bago kanselahin." } },
+    summary: { title: "Buod ng Order", service: "Serbisyo", quantity: "Dami", date: "Petsa ng Order", status: "Katayuan", description: "Detalye ng Problema", visit_cost: "Bayad sa Pagbisita", subtotal: "Subtotal", tax: "Buwis ({rate}%)", wallet_balance: "Balanse sa Wallet", total: "Kabuuan", pay: "Magbayad Ngayon", confirm: "Kumpirmahin" },
+    status: { title: "Katayuan ng Order", new: "Naghahanap ng technician", confirmed: "Nakumpirma", on_the_way: "Technician ay papunta", arrived: "Technician ay dumating", started: "Isinasagawa", completed: "Natapos" },
+    service_provider: { title: "Technician", phone: "Telepono", actions: { view_on_map: "Tingnan sa Mapa", call: "Tumawag", whatsapp: "WhatsApp" } },
+    invoice: { title: "Detalye ng Invoice", price: "Presyo", tax: "VAT ({rate}%)", total: "Kabuuan", view_details: "Detalye", hide_details: "Itago ang Detalye", visit_cost: "Bayad sa Pagbisita", coupons: "Discount Code", wallet_balance: "Balanse sa Wallet" },
+    canceled: { title: "Kanselado ang Order", subtitle: "Ibinalik ang pondo sa iyong wallet" },
+    extra: { title: "Karagdagang Serbisyo", unpaid: "Hindi Bayad", paid: "Bayad na", view_details: "Detalye", invoice: { title: "Detalye ng Karagdagang Serbisyo", price: "Presyo ng Serbisyo", tax: "Buwis", materials: "Materyales" } }
+  },
+  review: {
+    title: "Suriin ang Serbisyo",
+    price: "Presyo",
+    rate: "Gaano ka nasisiyahan?",
+    notes: "Komento (Opsyonal)",
+    notes_placeholder: "Ilagay ang iyong mungkahi...",
+    actions: { send: "Ipadala Pagsusuri", skip: "Laktawan" }
+  },
+  about: {
+    hero: { title: "Tashyik - Serbisyo na Propesyonal", description: "Platform na nag-uugnay sa iyo sa mga technician.", subtitle: { part_1: "Sino", part_2: "Kami?" }, actions: { discover: "Mas Kilalanin Kami" }, highlight: { title: "100% Maaasahan", subtitle: "Mga Na-verify na Technician" } },
+    story: { title: "Ang Aming Kuwento", paragraph_1: "Sinimulan namin ang Tashyik upang padaliin ang buhay ng tao.", paragraph_2: "Ang aming paningin ay lumikha ng isang propesyonal na komunidad." },
+    features: { title: { part_1: "Bakit Piliin ang", part_2: "Tashyik?" }, subtitle: "Hindi lang kami isang app, kami ay iyong maaasahang kasosyo.", feature_1: { title: "Birtud na Propesyonal", description: "Pumipili kami ng mabuti." }, feature_2: { title: "Mabilis", description: "Darating kami agad." }, feature_3: { title: "Ligtas", description: "Ligtas na paraan ng pagbabayad." }, feature_4: { title: "Real-time", description: "Sundan ang iyong order ng diretso." } },
+    stats_1: { title: "3,800+", subtitle: "Technician" },
+    stats_2: { title: "632,000+", subtitle: "Completed Orders" },
+    stats_3: { title: "4.8", subtitle: "Customer Score" },
+    audience: { title: "Saan Kami Naglilingkod?", subtitle: "Kahit anong kailangan, nariyan ang Tashyik.", individuals: { title: "May-ari ng Bahay", description: "Para sa iyo ang kaginhawaan." }, institutions: { title: "Institusyon", description: "Tuloy-tuloy ang negosyo." }, service_providers: { title: "Technician", description: "Kumita kasama namin." } }
+  },
+  contact: {
+    title: "Makipag-ugnayan Direkta sa Amin",
+    subtitle: "Handa ang aming koponan na tulungan ka.",
+    hero: { title: "Kamusta! Paano kami makakatulong?", description: "Maaari kang sumulat at mabilis kaming tutugon." },
+    inputs: { name: { title: "Pangalan", placeholder: "Ilagay ang iyong pangalan" }, subject: { title: "Paksa", placeholder: "Katanungan, Reklamo, atbp." }, message: { title: "Mensahe", placeholder: "Isulat ang iyong mensahe dito..." } },
+    actions: { send: "Ipadala ang Mensahe" },
+    info: { whatsapp: "WhatsApp", phone: "Telepono", email: "Email" },
+    more_info: { title: "Sinasaklaw ang lahat", subtitle: "Buong Saudi Arabia" },
+    map: { title: "Aming Lokasyon", subtitle: "Bisitahin ang aming opisina sa Riyadh" },
+    message_sent: "Matagumpay na Naipadala ang Mensahe"
+  },
+  articles: {
+    seo: { title: "Mga Artikulo - Tashyik", description: "Basahin ang mga pinakabagong artikulo at kumuha ng mga tip sa pagpapanatili ng bahay." },
+    hero: { title: "Mga Artikulo", subtitle: "Mga kapaki-pakinabang na tip at impormasyon." },
+    featured_badge: "Itinatampok na Artikulo",
+    read_more: "Magbasa Pa",
+    share: "Ibahagi ang Artikulo",
+    empty: "Walang mga artikulong magagamit sa ngayon",
+    related: "Mga Kaugnay na Artikulo"
+  },
+  institution: {
+    title: "Pamahalaan ang mga Empleyado",
+    subtitle: "Tingnan ang performance ng mga empleyado ng institusyon",
+    seo_title: "Pamahalaan ang mga Empleyado",
+    summary: { active_members: "Mga Aktibong Empleyado", this_month_orders: "Mga Order Ngayong Buwan", this_month_earnings: "Kita Ngayong Buwan", balance: "Kasalukuyang Balanse" },
+    member: { total_orders: "Kabuuang Order", completed_orders: "Nakumpletong Order", this_month: "Ngayong Buwan", earnings: "Mga Kita", joined: "Sumali Noong" },
+    empty: { title: "Walang empleyado", subtitle: "Wala pang mga empleyadong naidagdag sa institusyon." },
+    status: { active: "Aktibo", pending: "Nakabinbin", inactive: "Hindi Aktibo" },
+    filter: { all: "Lahat", search: "Maghanap ayon sa pangalan o telepono...", results: "{count} mga resulta", no_results: "Walang nahanap na resulta", clear: "Tanggalin ang filter" },
+    sort: { name: "Pagsunud-sunurin ayon sa pangalan", earnings: "Pinakamataas na kita", orders: "Pinakamaraming order", this_month: "Pinakaaktibo ngayong buwan" }
+  }
+};
+
+export { tl as default };
+//# sourceMappingURL=tl.mjs.map
