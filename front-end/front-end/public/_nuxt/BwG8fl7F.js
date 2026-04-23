@@ -1,1 +1,0 @@
-import{c as t,g as s,o as n,t as o}from"#entry";const a=["textContent"],l={__name:"InputsError",props:["message"],setup(e){return(r,c)=>e.message?(n(),t("span",{key:0,class:"text-red-500 text-[15px] mt-1 block",textContent:o(e.message)},null,8,a)):s("",!0)}};export{l as _};
